@@ -1,0 +1,5 @@
+/target
+/tools/protoc
+/out
+/dist
+error.txt
